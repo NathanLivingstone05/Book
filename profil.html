@@ -2,1284 +2,586 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Profil complet de Nathan Livingstone — diplômé BUT TC MDEE à l'IUT de Toulon. Expériences, formation, compétences. Commercial en CDI chez Axess Industries.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil et CV — Nathan Livingstone | Commercial B2B</title>
+  <meta name="description" content="Profil complet de Nathan Livingstone — diplômé BUT TC MDEE à l'IUT de Toulon. Expériences, formation, compétences. Commercial B2B en CDI chez Axess Industries.">
   <meta name="author" content="Nathan Livingstone">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://nathanlivingstone05.github.io/Book/profil.html">
   <meta property="og:title" content="Profil — Nathan Livingstone | Commercial">
-  <meta property="og:description" content="CV complet : expériences professionnelles, formation BUT TC MDEE, finaliste Les Négociales 2025 (Top 4% national). Commercial en CDI chez Axess Industries.">
+  <meta property="og:description" content="CV complet : expériences professionnelles, formation BUT TC MDEE, finaliste Les Négociales 2025 (Top 4% national). Commercial B2B en CDI chez Axess Industries.">
   <meta property="og:url" content="https://nathanlivingstone05.github.io/Book/profil.html">
   <meta property="og:image" content="https://nathanlivingstone05.github.io/Book/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
-  <title>Profil & CV — Nathan Livingstone | Commercial</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="style.css">
-  <style>
-
-    /* ═══════════════════════════════════════════
-       LAYOUT
-    ═══════════════════════════════════════════ */
-    .profil-outer {
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 3rem 2.5rem 6rem;
-    }
-
-    /* ═══════════════════════════════════════════
-       PROFIL CARD STRIP (ex-sidebar horizontal)
-    ═══════════════════════════════════════════ */
-    .profil-card-strip {
-      display: grid;
-      grid-template-columns: 240px 1fr 1fr;
-      gap: 2.5rem;
-      align-items: start;
-      margin-bottom: 3rem;
-    }
-    .profil-card-details,
-    .profil-card-extra {
-      display: flex;
-      flex-direction: column;
-    }
-
-    /* Identité sidebar — glass */
-    .sid-identity {
-      background: linear-gradient(135deg, rgba(255,255,255,.7), rgba(255,255,255,.34));
-      backdrop-filter: blur(20px) saturate(1.9); -webkit-backdrop-filter: blur(20px) saturate(1.9);
-      border: 1px solid rgba(255,255,255,.65);
-      border-radius: var(--radius-lg);
-      padding: 1.8rem 1.6rem;
-      margin-bottom: 1.6rem;
-      position: relative;
-      overflow: hidden;
-      box-shadow: 0 8px 32px rgba(21,22,44,.08), inset 0 1px 0 rgba(255,255,255,.7), inset 0 -1px 0 rgba(255,255,255,.15);
-    }
-    .sid-identity::before {
-      content: '';
-      position: absolute; top: 0; left: 8%; right: 8%; height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(255,255,255,.9), transparent);
-      pointer-events: none;
-    }
-    .sid-name {
-      font-family: var(--font-display);
-      font-size: 1.5rem; font-weight: 700;
-      color: var(--ink); line-height: 1.15;
-      margin-bottom: .4rem; letter-spacing: -.02em;
-    }
-    .sid-name span {
-      color: var(--indigo);
-      background: linear-gradient(100deg, var(--indigo) 15%, var(--coral) 85%);
-      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
-    }
-    .sid-title {
-      font-size: .72rem; font-weight: 700;
-      text-transform: uppercase; letter-spacing: .08em;
-      color: var(--ink-soft); line-height: 1.5;
-      margin-bottom: 1rem;
-    }
-    .sid-avail {
-      display: inline-flex; align-items: center; gap: .45rem;
-      background: var(--coral-50);
-      border: 1px solid rgba(255,100,82,.2);
-      padding: .3rem .8rem; border-radius: 50px;
-      font-size: .67rem; font-weight: 700;
-      color: var(--coral-600); letter-spacing: .03em;
-    }
-    .avail-dot {
-      width: 6px; height: 6px; border-radius: 50%;
-      background: var(--coral); flex-shrink: 0;
-      animation: pulse-dot 2s ease-in-out infinite;
-    }
-    @keyframes pulse-dot {
-      0%,100% { opacity:1; transform:scale(1); }
-      50% { opacity:.5; transform:scale(1.3); }
-    }
-
-    /* Blocs sidebar */
-    .sidebar-block { margin-bottom: 1.4rem; }
-
-    .sidebar-label {
-      font-size: .6rem; font-weight: 700;
-      text-transform: uppercase; letter-spacing: .16em;
-      color: var(--indigo); margin-bottom: .7rem;
-      display: flex; align-items: center; gap: .6rem;
-    }
-    .sidebar-label::after {
-      content: ''; flex: 1; height: 1px; background: var(--indigo-100);
-    }
-
-    /* Contact */
-    .contact-item {
-      display: flex; align-items: center; gap: .7rem;
-      padding: .42rem 0; border-bottom: 1px solid var(--border);
-      font-size: .81rem; color: var(--ink-soft);
-    }
-    .contact-item:last-child { border-bottom: none; }
-    .contact-item a { color: inherit; text-decoration: none; transition: var(--transition); }
-    .contact-item a:hover { color: var(--indigo); }
-    .contact-icon {
-      width: 26px; height: 26px; border-radius: 6px;
-      background: var(--indigo-100); display: flex;
-      align-items: center; justify-content: center;
-      color: var(--indigo); flex-shrink: 0;
-    }
-
-    /* Langues */
-    .lang-row {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: .5rem 0; border-bottom: 1px solid var(--border);
-    }
-    .lang-row:last-child { border-bottom: none; }
-    .lang-row-name { font-size: .84rem; font-weight: 600; color: var(--ink); }
-    .lang-badge {
-      font-size: .62rem; font-weight: 700; color: var(--indigo);
-      text-transform: uppercase; letter-spacing: .05em;
-      padding: .16rem .55rem;
-      background: var(--indigo-100); border-radius: 50px;
-    }
-
-    /* Skill chips */
-    .skill-chips { display: flex; flex-wrap: wrap; gap: .28rem; }
-    .skill-chip {
-      padding: .22rem .65rem;
-      background: var(--bg-soft); color: var(--ink-soft);
-      font-size: .67rem; font-weight: 600; border-radius: 50px;
-      border: 1px solid var(--border); transition: var(--transition); cursor: default;
-    }
-    .skill-chip:hover { background: var(--indigo-100); color: var(--indigo-900); border-color: transparent; }
-
-    /* Intérêts */
-    .interest-row {
-      display: flex; align-items: flex-start; gap: .55rem;
-      padding: .3rem 0; font-size: .8rem; color: var(--ink-soft); line-height: 1.5;
-    }
-    .interest-dot {
-      width: 5px; height: 5px; border-radius: 50%;
-      background: linear-gradient(135deg, var(--indigo), var(--coral));
-      flex-shrink: 0; margin-top: .42rem;
-    }
-
-    /* ═══════════════════════════════════════════
-       MAIN
-    ═══════════════════════════════════════════ */
-    .profil-main { min-width: 0; }
-
-    /* Action buttons (Print / Download CV) */
-    .profil-actions { margin-bottom: 2.2rem; display: flex; flex-wrap: wrap; gap: .7rem; }
-    .btn-print, .btn-cv {
-      -webkit-appearance: none; appearance: none;
-      display: inline-flex; align-items: center; gap: .5rem;
-      padding: .65rem 1.5rem;
-      font-family: var(--font-body); font-size: .78rem;
-      font-weight: 700; letter-spacing: .01em;
-      border-radius: 50px; cursor: pointer; border: none;
-      transition: var(--transition);
-      text-decoration: none;
-    }
-    .btn-print {
-      background: linear-gradient(135deg, rgba(255,255,255,.68), rgba(255,255,255,.32));
-      backdrop-filter: blur(16px) saturate(1.8); -webkit-backdrop-filter: blur(16px) saturate(1.8);
-      border: 1px solid rgba(255,255,255,.6); color: var(--ink);
-      box-shadow: 0 6px 20px rgba(21,22,44,.07), inset 0 1px 0 rgba(255,255,255,.6);
-    }
-    .btn-print:hover { color: var(--indigo); transform: translateY(-2px); }
-    .btn-cv {
-      background: var(--indigo);
-      color: var(--white);
-      box-shadow: var(--shadow-indigo);
-    }
-    .btn-cv:hover {
-      transform: translateY(-2px);
-      background: var(--indigo-700);
-      box-shadow: 0 18px 40px rgba(79,70,229,.34);
-      color: var(--white);
-    }
-    .btn-print svg, .btn-cv svg { width: 13px; height: 13px; }
-
-    /* Bande identité — glass */
-    .identity-strip {
-      display: grid; grid-template-columns: repeat(4,1fr);
-      gap: 0; border-radius: var(--radius-lg);
-      overflow: hidden;
-      border: 1px solid rgba(255,255,255,.6);
-      margin-bottom: 2.4rem;
-      background: linear-gradient(135deg, rgba(255,255,255,.6), rgba(255,255,255,.28));
-      backdrop-filter: blur(20px) saturate(1.9); -webkit-backdrop-filter: blur(20px) saturate(1.9);
-      box-shadow: 0 8px 32px rgba(21,22,44,.07), inset 0 1px 0 rgba(255,255,255,.7);
-    }
-    .id-stat {
-      padding: 1.2rem 1.4rem;
-      text-align: center;
-      border-right: 1px solid rgba(255,255,255,.5);
-    }
-    .id-stat:last-child { border-right: none; }
-    .id-val {
-      font-family: var(--font-display); font-size: 1.5rem;
-      font-weight: 700; color: var(--ink); line-height: 1;
-      margin-bottom: .25rem; letter-spacing: -.02em;
-    }
-    .id-val sup { font-size: .7em; vertical-align: super; }
-    .id-val .gold {
-      color: var(--indigo);
-      background: linear-gradient(100deg, var(--indigo) 15%, var(--coral) 85%);
-      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
-    }
-    .id-label {
-      font-size: .65rem; font-weight: 700; text-transform: uppercase;
-      letter-spacing: .06em; color: var(--ink-faint); line-height: 1.4;
-    }
-
-    /* Section titre */
-    .profil-section { margin-bottom: 2.6rem; }
-    .profil-section:last-child { margin-bottom: 0; }
-
-    .section-title {
-      font-family: var(--font-display); font-size: 1.4rem;
-      font-weight: 700; color: var(--ink);
-      margin-bottom: 1.4rem; padding-bottom: .8rem;
-      border-bottom: 1px solid var(--border);
-      display: flex; align-items: center; gap: .8rem;
-      letter-spacing: -.01em;
-    }
-    .section-title::before {
-      content: ''; width: 4px; height: 1.1em;
-      background: linear-gradient(to bottom, var(--indigo), var(--coral));
-      border-radius: 2px; flex-shrink: 0;
-    }
-
-    /* Présentation */
-    .intro-card {
-      background: linear-gradient(135deg, rgba(255,255,255,.7), rgba(255,255,255,.34));
-      backdrop-filter: blur(20px) saturate(1.9); -webkit-backdrop-filter: blur(20px) saturate(1.9);
-      border-radius: var(--radius-lg);
-      padding: 1.8rem 2rem;
-      border: 1px solid rgba(255,255,255,.65);
-      box-shadow: 0 8px 32px rgba(21,22,44,.06), inset 0 1px 0 rgba(255,255,255,.7);
-    }
-    .intro-card p {
-      font-size: .92rem; color: var(--ink-soft);
-      line-height: 1.88; margin: 0 0 1rem; max-width: 100%;
-    }
-    .intro-card p:last-of-type { margin-bottom: 0; }
-    .quality-row {
-      display: flex; gap: .4rem; flex-wrap: wrap; margin-top: 1.2rem;
-    }
-    .quality-tag {
-      padding: .3rem .85rem;
-      background: linear-gradient(135deg, var(--indigo-100), var(--coral-50));
-      color: var(--indigo-900); font-size: .68rem; font-weight: 700;
-      border-radius: 50px; text-transform: uppercase; letter-spacing: .05em;
-      transition: transform .25s var(--ease), box-shadow .3s var(--ease);
-      cursor: default;
-    }
-    .quality-tag:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
-
-    /* Timeline */
-    .timeline { position: relative; padding-left: 1.8rem; }
-    .timeline::before {
-      content: ''; position: absolute; left: .35rem;
-      top: .6rem; bottom: .6rem; width: 1px;
-      background: linear-gradient(to bottom, var(--indigo-100), var(--border) 80%, transparent);
-    }
-
-    .tl-item { position: relative; padding-bottom: 2.2rem; transition: transform .35s var(--ease); }
-    .tl-item:last-child { padding-bottom: 0; }
-    .tl-item:hover { transform: translateX(3px); }
-
-    .tl-dot {
-      position: absolute; left: -1.53rem; top: .45rem;
-      width: 10px; height: 10px; border-radius: 50%;
-      background: linear-gradient(135deg, var(--indigo), var(--coral)); border: 2px solid var(--white);
-      box-shadow: 0 0 0 2px var(--indigo-100); transition: all .35s var(--ease);
-    }
-    .tl-item:hover .tl-dot { box-shadow: 0 0 0 4px var(--indigo-100); transform: scale(1.25); }
-
-    .tl-header {
-      display: flex; align-items: flex-start;
-      justify-content: space-between; gap: 1rem;
-      margin-bottom: .4rem;
-    }
-    .tl-company {
-      font-size: .98rem; font-weight: 700;
-      color: var(--ink); line-height: 1.3;
-      transition: color .25s var(--ease);
-    }
-    .tl-item:hover .tl-company { color: var(--indigo); }
-    .tl-date {
-      font-size: .67rem; font-weight: 700;
-      text-transform: uppercase; letter-spacing: .06em;
-      color: var(--coral-600); white-space: nowrap; flex-shrink: 0;
-      margin-top: .1rem;
-    }
-    .tl-role {
-      font-size: .9rem; font-weight: 600;
-      color: var(--ink-soft); margin-bottom: .6rem;
-    }
-    .tl-desc {
-      font-size: .85rem; color: var(--ink-soft);
-      line-height: 1.82; margin: 0; max-width: 100%;
-    }
-    .tl-tags { display: flex; flex-wrap: wrap; gap: .28rem; margin-top: .65rem; }
-    .tl-tag {
-      padding: .16rem .58rem;
-      background: var(--bg-soft); color: var(--ink-soft); border: 1px solid var(--border);
-      font-size: .62rem; font-weight: 600;
-      border-radius: 50px; letter-spacing: .02em; text-transform: uppercase;
-    }
-    .tl-tag.accent { background: var(--indigo-100); color: var(--indigo-900); border-color: transparent; }
-    .tl-media-row { display: flex; gap: 1.2rem; align-items: flex-start; }
-    .tl-media-thumb { width: 160px; flex-shrink: 0; border-radius: var(--radius-md); overflow: hidden; aspect-ratio: 4/3; }
-    @media(max-width:640px) {
-      .tl-media-row { flex-direction: column; }
-      .tl-media-thumb { width: 100%; order: -1; }
-    }
-
-    /* Réalisation — bandeau vif façon CTA */
-    .achievement-card {
-      background: linear-gradient(135deg, var(--indigo) 0%, #6C5CE7 55%, var(--coral) 130%);
-      border-radius: var(--radius-lg);
-      padding: 2.2rem 2.6rem; position: relative; overflow: hidden;
-      display: grid; grid-template-columns: 175px 1fr;
-      gap: 2rem; align-items: center;
-    }
-    .achievement-card::before {
-      content: ''; position: absolute; top: -20%; left: -8%; width: 45%; height: 70%;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(255,255,255,.16), transparent 70%);
-      pointer-events: none;
-    }
-    .achievement-card::after {
-      content: ''; position: absolute; bottom: -20%; right: -5%; width: 40%; height: 65%;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(255,255,255,.12), transparent 70%);
-      pointer-events: none;
-    }
-    .ach-rank {
-      text-align: center;
-      font-family: var(--font-display);
-      font-size: clamp(3.6rem, 7vw, 5rem); font-weight: 700;
-      color: var(--white); line-height: 1;
-    }
-    .ach-rank sup { font-size: 1.3rem; vertical-align: super; }
-    .ach-rank-sub {
-      font-size: .62rem; font-weight: 700;
-      text-transform: uppercase; letter-spacing: .06em;
-      color: rgba(255,255,255,.75); margin-top: .2rem; text-align: center;
-    }
-    .ach-badge {
-      display: inline-block; padding: .18rem .65rem;
-      background: rgba(255,255,255,.18); color: var(--white);
-      font-size: .6rem; font-weight: 700; border-radius: 50px;
-      letter-spacing: .08em; text-transform: uppercase;
-      margin-bottom: .55rem; border: 1px solid rgba(255,255,255,.25);
-    }
-    .ach-title {
-      color: var(--white); font-family: var(--font-display);
-      font-size: 1.45rem; font-weight: 700; margin-bottom: .35rem; line-height: 1.2;
-    }
-    .ach-desc {
-      color: rgba(255,255,255,.88); font-size: .85rem;
-      line-height: 1.75; margin: 0; max-width: 100%;
-    }
-    .ach-desc strong { color: var(--white); }
-
-    /* Projet pro */
-    .project-card {
-      background: linear-gradient(135deg, var(--indigo-50) 0%, var(--coral-50) 100%);
-      border-radius: var(--radius-lg); padding: 2rem 2.2rem;
-      border: 1px solid rgba(255,255,255,.6); position: relative;
-    }
-    .project-card::before {
-      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
-      background: linear-gradient(90deg, var(--indigo), var(--coral));
-      border-radius: var(--radius-lg) var(--radius-lg) 0 0;
-    }
-    .project-items { display: flex; flex-direction: column; gap: 1.4rem; }
-    .project-item { display: flex; gap: 1rem; align-items: flex-start; }
-    .project-icon {
-      width: 38px; height: 38px; border-radius: 10px; flex-shrink: 0;
-      background: var(--white); border: 1px solid rgba(255,255,255,.7);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--indigo); margin-top: .1rem; box-shadow: var(--shadow-sm);
-    }
-    .project-content {}
-    .project-name {
-      font-size: .9rem; font-weight: 700; color: var(--ink);
-      margin-bottom: .25rem; line-height: 1.3;
-    }
-    .project-desc {
-      font-size: .83rem; color: var(--ink-soft);
-      line-height: 1.78; margin: 0; max-width: 100%;
-    }
-    .pp-tags { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: 1.4rem; }
-    .pp-tag {
-      padding: .22rem .7rem;
-      background: rgba(255,255,255,.7); color: var(--ink-soft);
-      font-size: .67rem; font-weight: 600; border-radius: 50px;
-      border: 1px solid rgba(255,255,255,.7);
-    }
-
-    /* ═══════════════════════════════════════════
-       COMPÉTENCES — grille de 3 cartes glass
-    ═══════════════════════════════════════════ */
-    .comp-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.6rem; }
-    .comp-card {
-      background: linear-gradient(135deg, rgba(255,255,255,.7), rgba(255,255,255,.34));
-      backdrop-filter: blur(20px) saturate(1.9); -webkit-backdrop-filter: blur(20px) saturate(1.9);
-      border-radius: var(--radius-lg);
-      padding: 1.8rem 1.9rem; border: 1px solid rgba(255,255,255,.65);
-      transition: var(--transition-slow); position: relative; overflow: hidden; will-change: transform;
-      box-shadow: 0 8px 32px rgba(21,22,44,.07), inset 0 1px 0 rgba(255,255,255,.7);
-    }
-    .comp-card::before {
-      content: ''; position: absolute; top: 0; left: 8%; right: 8%; height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(255,255,255,.9), transparent);
-      pointer-events: none;
-    }
-    .comp-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(21,22,44,.12); }
-    .comp-card-header { display: flex; align-items: center; gap: .8rem; margin-bottom: 1.2rem; }
-    .comp-icon {
-      width: 38px; height: 38px; border-radius: 10px; flex-shrink: 0;
-      background: var(--indigo-100); color: var(--indigo);
-      display: flex; align-items: center; justify-content: center;
-    }
-    .comp-card-header h3 {
-      font-family: var(--font-display); font-size: 1.02rem; font-weight: 700;
-      color: var(--ink); margin: 0;
-    }
-    .comp-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: .85rem; }
-    .comp-list li { font-size: .82rem; color: var(--ink-soft); line-height: 1.6; }
-    .comp-list li strong { color: var(--ink); }
-    @media(max-width:900px) { .comp-grid { grid-template-columns: 1fr; } }
-
-    /* ═══════════════════════════════════════════
-       RESPONSIVE
-    ═══════════════════════════════════════════ */
-    @media(max-width:800px) {
-      .profil-card-strip { grid-template-columns: 1fr 1fr; }
-      .sid-identity { grid-column: 1 / -1; }
-      .identity-strip { grid-template-columns: repeat(2,1fr); }
-      .achievement-card { grid-template-columns: 1fr; gap: 1.4rem; }
-      .ach-rank { text-align: left; display: inline; font-size: 2.8rem; }
-      .ach-rank-sub { display: inline; margin-left: .4rem; font-size: .6rem; }
-    }
-    @media(max-width:540px) {
-      .profil-outer { padding: 1.8rem 1.2rem 4rem; }
-      .profil-card-strip { grid-template-columns: 1fr; }
-      .identity-strip { grid-template-columns: 1fr 1fr; }
-      .achievement-card { padding: 1.6rem; }
-    }
-    @media(max-width:420px) {
-      .identity-strip { grid-template-columns: 1fr; }
-      .id-stat { border-right: none; border-bottom: 1px solid rgba(255,255,255,.5); }
-      .id-stat:last-child { border-bottom: none; }
-    }
-
-    /* ═══════════════════════════════════════════
-       ÉDITORIAL HERO — clair, avec halos indigo/corail
-    ═══════════════════════════════════════════ */
-    .profil-hero {
-      position: relative;
-      overflow: hidden;
-      padding: 8rem 2.5rem 4.5rem;
-      isolation: isolate;
-    }
-    .profil-hero::before {
-      content: '';
-      position: absolute; top: -12%; right: -8%; width: 55%; height: 62%;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(79,70,229,.18) 0%, transparent 70%);
-      pointer-events: none; filter: blur(10px); z-index: 0;
-    }
-    .profil-hero::after {
-      content: '';
-      position: absolute; bottom: -18%; left: -10%; width: 50%; height: 58%;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(255,100,82,.16) 0%, transparent 70%);
-      pointer-events: none; filter: blur(10px); z-index: 0;
-    }
-    .profil-hero-inner {
-      max-width: 1200px;
-      margin: 0 auto;
-      position: relative;
-      z-index: 1;
-    }
-    .profil-hero-meta {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 1rem;
-      margin-bottom: 3rem;
-      font-family: var(--font-body);
-      font-size: .68rem;
-      font-weight: 700;
-      letter-spacing: .1em;
-      color: var(--indigo);
-    }
-    .profil-hero-meta-line {
-      flex: 1;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, var(--border), transparent);
-    }
-    .profil-hero-name {
-      font-family: var(--font-display);
-      font-size: clamp(3.4rem, 10vw, 8rem);
-      font-weight: 700;
-      color: var(--ink);
-      line-height: 1.14;
-      letter-spacing: -.03em;
-      margin: 0;
-    }
-    .profil-hero-name .first {
-      display: block;
-    }
-    .profil-hero-name .last {
-      display: block;
-      font-weight: 700;
-      color: var(--indigo);
-      background: linear-gradient(100deg, var(--indigo) 15%, var(--coral) 85%);
-      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
-    }
-    .profil-hero-tagline {
-      font-family: var(--font-body);
-      font-size: clamp(1.05rem, 1.8vw, 1.3rem);
-      font-weight: 600;
-      color: var(--coral-600);
-      max-width: 660px;
-      margin-top: 2rem;
-      line-height: 1.55;
-    }
-    .profil-hero-bottom {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 2rem;
-      margin-top: 3rem;
-      flex-wrap: wrap;
-    }
-    .profil-hero-bottom-left {
-      display: flex;
-      flex-direction: column;
-      gap: .5rem;
-      font-family: var(--font-body);
-      font-size: .8rem;
-      color: var(--ink-soft);
-      font-weight: 500;
-    }
-    .profil-hero-bottom-left strong {
-      color: var(--ink);
-      font-weight: 700;
-    }
-    .profil-hero-anchor {
-      display: inline-flex;
-      align-items: center;
-      gap: .55rem;
-      font-family: var(--font-body);
-      font-size: .74rem;
-      font-weight: 700;
-      color: var(--indigo-700);
-      padding: .65rem 1.4rem;
-      border-radius: 50px;
-      background: linear-gradient(135deg, rgba(255,255,255,.62), rgba(255,255,255,.28));
-      backdrop-filter: blur(20px) saturate(1.9); -webkit-backdrop-filter: blur(20px) saturate(1.9);
-      border: 1px solid rgba(255,255,255,.65);
-      box-shadow: 0 8px 24px rgba(21,22,44,.08), inset 0 1px 0 rgba(255,255,255,.7);
-      transition: var(--transition);
-    }
-    .profil-hero-anchor:hover {
-      transform: translateY(-2px);
-    }
-    .profil-hero-anchor svg {
-      width: 12px; height: 12px;
-      transition: transform .35s var(--ease);
-    }
-    .profil-hero-anchor:hover svg { transform: translateY(3px); }
-    @media (max-width: 768px) {
-      .profil-hero { padding: 6rem 1.5rem 3.5rem; }
-      .profil-hero-meta { margin-bottom: 2.2rem; flex-direction: column; align-items: flex-start; }
-      .profil-hero-meta-line { display: none; }
-      .profil-hero-tagline { margin-top: 1.4rem; }
-      .profil-hero-bottom { margin-top: 2.2rem; }
-    }
-
-    /* ═══════════════════════════════════════════
-       RECOMMANDATIONS — quote blocks clairs
-    ═══════════════════════════════════════════ */
-    .reco-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; }
-    @media(max-width: 900px) { .reco-grid { grid-template-columns: 1fr; } }
-
-    /* Photo Négociales — banniere + portrait cote a cote */
-    .neg-photo-grid { display: grid; grid-template-columns: 1fr 210px; gap: 1rem; margin-top: 1.6rem; }
-    @media(max-width: 700px) { .neg-photo-grid { grid-template-columns: 1fr; } }
-    .reco-block {
-      background: linear-gradient(135deg, var(--indigo-50) 0%, var(--coral-50) 100%);
-      border-radius: var(--radius-lg);
-      padding: 2.4rem 2.6rem;
-      position: relative;
-      border: 1px solid rgba(255,255,255,.6);
-      overflow: hidden;
-      isolation: isolate;
-    }
-    .reco-block::before {
-      content: '"';
-      position: absolute;
-      top: -1.5rem;
-      left: 1.4rem;
-      font-family: var(--font-display);
-      font-size: 9rem;
-      font-weight: 700;
-      color: var(--indigo);
-      opacity: .14;
-      line-height: 1;
-      pointer-events: none;
-      z-index: 0;
-    }
-    .reco-quote {
-      font-family: var(--font-body);
-      font-weight: 600;
-      font-size: clamp(1.05rem, 1.8vw, 1.3rem);
-      color: var(--ink);
-      line-height: 1.65;
-      max-width: 100%;
-      margin: 0 0 1.3rem;
-      position: relative;
-      z-index: 1;
-    }
-    .reco-cite {
-      display: flex;
-      align-items: center;
-      gap: .8rem;
-      padding-top: 1.2rem;
-      border-top: 1px solid rgba(255,255,255,.6);
-      position: relative;
-      z-index: 1;
-    }
-    .reco-cite-name {
-      font-family: var(--font-body);
-      font-size: .85rem;
-      font-weight: 700;
-      color: var(--ink);
-    }
-    .reco-cite-role {
-      font-family: var(--font-body);
-      font-size: .72rem;
-      font-weight: 500;
-      color: var(--ink-soft);
-    }
-    .reco-cite-divider {
-      width: 4px;
-      height: 4px;
-      background: var(--coral);
-      border-radius: 50%;
-      flex-shrink: 0;
-    }
-
-    /* Print */
-    @media print {
-      .nav, .footer, .scroll-top, .nav-overlay, .breadcrumbs, .profil-actions, .profil-hero-anchor { display: none !important; }
-      .profil-hero { padding: 1.5rem; min-height: auto; background: white; color: black; }
-      .profil-hero::before, .profil-hero::after { display: none; }
-      .profil-hero-name, .profil-hero-name .first, .profil-hero-name .last {
-        color: black !important;
-        -webkit-text-fill-color: black !important;
-        background: none !important;
-        font-size: 2.5rem !important;
-      }
-      .profil-outer { padding: 1rem; }
-      .profil-card-strip { grid-template-columns: 1fr 1fr 1fr; }
-      .tl-item, .achievement-card, .project-card, .intro-card, .reco-block { page-break-inside: avoid; }
-    }
-  </style>
+  <script src="nav.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-  <!-- ═══════════════════════════════════════════
-       HERO ÉDITORIAL — typographie monumentale
-       Pattern issu MCP magic 21st.dev (adapté vanilla)
-       ═══════════════════════════════════════════ -->
-  <section class="profil-hero">
-    <div class="profil-hero-inner">
-      <div class="profil-hero-meta">
-        <span>/ Profil &amp; CV</span>
-        <span class="profil-hero-meta-line" aria-hidden="true"></span>
-        <span>2026 · La Garde, Var</span>
+  <header class="gnav glass" id="gnav">
+    <nav class="gnav-inner" aria-label="Navigation principale">
+      <a class="gnav-logo" href="index.html">Nathan Livingstone</a>
+      <ul class="gnav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="profil.html" aria-current="page">Profil</a></li>
+        <li><a href="formation.html">Formation</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a class="btn btn-primary btn-sm gnav-cta" href="CV-Nathan-Livingstone.pdf" download>Télécharger le CV</a>
+      <button class="gnav-burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="gmenu"><span></span><span></span></button>
+    </nav>
+  </header>
+  <div class="gmenu glass" id="gmenu">
+    <ul class="gmenu-links">
+      <li style="--i:0"><a href="index.html">Accueil</a></li>
+      <li style="--i:1"><a href="profil.html" aria-current="page">Profil</a></li>
+      <li style="--i:2"><a href="formation.html">Formation</a></li>
+      <li style="--i:3"><a href="contact.html">Contact</a></li>
+    </ul>
+    <ul class="gmenu-sub">
+      <li style="--i:4"><a href="CV-Nathan-Livingstone.pdf" download>Télécharger le CV</a></li>
+      <li style="--i:5"><a href="https://www.linkedin.com/in/nathan-livingstone-0997a12a3" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul>
+  </div>
+
+  <main id="contenu">
+
+    <!-- Hero -->
+    <section class="hero">
+      <p class="eyebrow enter">Profil et CV</p>
+      <h1 class="display enter enter-2">Nathan <span class="grad-text">Livingstone</span></h1>
+      <p class="hero-sub enter enter-3">Diplômé en commerce, finaliste national des Négociales 2025 et <strong>commercial B2B chez Axess Industries.</strong></p>
+      <div class="cta-row enter enter-4">
+        <span class="status"><span class="status-dot" aria-hidden="true"></span>En poste · Ouvert à la discussion</span>
       </div>
+    </section>
 
-      <h1 class="profil-hero-name">
-        <span class="first">Nathan</span>
-        <span class="last">Livingstone</span>
-      </h1>
+    <!-- Navigation locale -->
+    <nav class="lnav" aria-label="Sections du profil">
+      <div class="lnav-inner glass">
+        <span class="lnav-title">Profil</span>
+        <ul class="lnav-links">
+          <li><a href="#presentation">Présentation</a></li>
+          <li><a href="#parcours">Parcours</a></li>
+          <li><a href="#formation">Formation</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#realisation">Négociales</a></li>
+          <li><a href="#projet">Projet</a></li>
+          <li><a href="#ailleurs">Photos</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="CV-Nathan-Livingstone.pdf" download>CV</a>
+      </div>
+    </nav>
 
-      <p class="profil-hero-tagline">
-        Diplômé en commerce, finaliste national des Négociales 2025,
-        commercial B2B chez Axess Industries.
-      </p>
-
-      <div class="profil-hero-bottom">
-        <div class="profil-hero-bottom-left">
-          <span><strong>BUT TC · MDEE</strong> — IUT de Toulon</span>
-          <span>Commercial B2B en CDI · Axess Industries</span>
+    <!-- Présentation -->
+    <section class="section" id="presentation" aria-labelledby="presentation-titre">
+      <div class="wrap">
+        <div class="wrap-text" style="margin-left:0">
+          <h2 class="headline reveal" id="presentation-titre">Présentation.</h2>
+          <p class="lead reveal" style="margin-top:28px">Titulaire d'un baccalauréat STMG <strong>mention Bien</strong>, j'ai obtenu en 2026 un <strong>BUT Techniques de Commercialisation</strong> à l'IUT de Toulon, spécialité Marketing digital, e-business et entrepreneuriat. Trois ans de formation combinant projets réels, stages et concours nationaux m'ont donné une vision complète du cycle commercial, <strong>de l'analyse de marché à la négociation B2B.</strong></p>
+          <p class="lead reveal" style="margin-top:20px">Je suis aujourd'hui <strong>commercial sédentaire B2B en CDI chez Axess Industries</strong>, sur le mobilier d'atelier et de bureau métallique. Une voie qui réunit mon goût du contact, mon sens du résultat et la rigueur développée depuis mon service civique aux Finances Publiques. Je reste à l'écoute des échanges et des opportunités.</p>
+          <ul class="chips reveal" style="margin-top:28px" aria-label="Qualités">
+            <li class="chip chip-accent">Ambitieux</li>
+            <li class="chip chip-accent">Logique</li>
+            <li class="chip chip-accent">Honnête</li>
+          </ul>
         </div>
-        <a href="#presentation" class="profil-hero-anchor">
-          Lire le profil
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
-        </a>
+
+        <div class="grid-2" style="margin-top:clamp(56px,7vw,88px)">
+          <div class="reveal">
+            <h3 class="group-title">Coordonnées</h3>
+            <div class="group">
+              <a class="row" href="tel:+33645207786">
+                <span class="row-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+                <span class="row-main"><span class="row-label">Téléphone</span><span class="row-value">06 45 20 77 86</span></span>
+                <svg class="row-chevron" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="row" href="mailto:livingstonenat@gmail.com">
+                <span class="row-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+                <span class="row-main"><span class="row-label">E-mail</span><span class="row-value">livingstonenat@gmail.com</span></span>
+                <svg class="row-chevron" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <div class="row">
+                <span class="row-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                <span class="row-main"><span class="row-label">Localisation</span><span class="row-value">La Garde, Var (83)</span></span>
+              </div>
+              <div class="row">
+                <span class="row-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+                <span class="row-main"><span class="row-label">Âge</span><span class="row-value"><span data-birthdate="2004-11-24">22</span> ans · né le 24 novembre 2004</span></span>
+              </div>
+            </div>
+
+            <h3 class="group-title">Langues</h3>
+            <div class="group">
+              <div class="row row-plain">
+                <span class="row-main"><span class="row-value">Français</span></span>
+                <span class="row-detail">Langue maternelle</span>
+              </div>
+              <a class="row row-plain" href="Certificat-EFSET-C1.pdf" target="_blank" rel="noopener">
+                <span class="row-main"><span class="row-value">Anglais</span></span>
+                <span class="row-detail">C1 · voir le certificat EFSET</span>
+                <svg class="row-chevron" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <h3 class="group-title">Compétences clés</h3>
+            <div class="group" style="padding:20px">
+              <ul class="chips">
+                <li class="chip">Négociation B2B</li>
+                <li class="chip">Vente conseil</li>
+                <li class="chip">Développement commercial</li>
+                <li class="chip">Relation client</li>
+                <li class="chip">Marketing stratégique</li>
+                <li class="chip">SEO et audit digital</li>
+                <li class="chip">CRM</li>
+                <li class="chip">Gestion de projet</li>
+                <li class="chip">Événementiel</li>
+                <li class="chip">Pack Office</li>
+                <li class="chip">Canva</li>
+                <li class="chip">WordPress</li>
+              </ul>
+            </div>
+
+            <h3 class="group-title">Centres d'intérêt</h3>
+            <div class="group">
+              <div class="row row-plain"><span class="row-main"><span class="row-value">Sport</span><span class="row-label">Ski, vélo, randonnée, natation, musculation</span></span></div>
+              <div class="row row-plain"><span class="row-main"><span class="row-value">Informatique</span><span class="row-label">Assemblage de PC, nouvelles technologies</span></span></div>
+              <div class="row row-plain"><span class="row-main"><span class="row-value">Finance et marchés</span><span class="row-label">Investissement, marchés financiers</span></span></div>
+              <div class="row row-plain"><span class="row-main"><span class="row-value">Voyages</span><span class="row-label">Séjour linguistique à Malte, été 2026</span></span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-row no-print reveal" style="justify-content:flex-start;margin-top:40px">
+          <a class="btn btn-primary" href="CV-Nathan-Livingstone.pdf" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+            Télécharger le CV
+          </a>
+          <button class="btn btn-secondary" type="button" onclick="window.print()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
+            Imprimer la page
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Toulon -->
+    <figure class="section section-tight" style="padding-top:0">
+      <div class="wrap reveal">
+        <div class="media media-wide">
+          <img src="photo-toulon.jpg" width="1350" height="1800" loading="lazy" decoding="async"
+               alt="Vue panoramique sur Toulon et la rade depuis les hauteurs">
+        </div>
+        <figcaption class="caption center" style="margin-top:14px">Toulon, ma ville d'études.</figcaption>
+      </div>
+    </figure>
+
+    <!-- Recommandations -->
+    <section class="section section-alt" aria-labelledby="reco-titre">
+      <div class="section-head reveal">
+        <h2 class="headline" id="reco-titre">Ils en parlent.</h2>
+        <p class="lead">Extraits de lettres de recommandation, disponibles en version complète sur demande.</p>
+      </div>
+      <div class="wrap grid-2">
+        <figure class="quote reveal">
+          <span class="quote-mark grad-text" aria-hidden="true">“</span>
+          <blockquote>
+            <p>Nathan a fait preuve d'une grande rigueur, d'une réelle capacité d'écoute et d'un sens du service qui ont marqué l'ensemble de l'équipe, qualités que je rencontre rarement chez un volontaire de cet âge.</p>
+          </blockquote>
+          <figcaption>
+            <span class="quote-name">Mme Colette Gaillard</span>
+            <span class="quote-role">Cheffe des impôts des entreprises · DGFIP Embrun</span>
+            <span class="quote-note">Lettre originale <a class="text-link" href="contact.html">disponible sur demande</a></span>
+          </figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <span class="quote-mark grad-text" aria-hidden="true">“</span>
+          <blockquote>
+            <p>Par ses qualités en conseil à la clientèle et sa probité, il s'est imposé comme un élément de confiance sur qui j'ai pu compter non plus comme stagiaire, mais en tant que salarié. Nathan est un garçon ambitieux et particulièrement motivé par la poursuite de ses objectifs académiques et professionnels.</p>
+          </blockquote>
+          <figcaption>
+            <span class="quote-name">Julien Morelli</span>
+            <span class="quote-role">Responsable des activités de loisirs · SEMLORE, Les Orres</span>
+            <span class="quote-note">Lettre originale <a class="text-link" href="contact.html">disponible sur demande</a></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Parcours -->
+    <section class="section" id="parcours" aria-labelledby="parcours-titre">
+      <div class="wrap">
+        <div class="section-head section-head-left reveal">
+          <h2 class="headline" id="parcours-titre">Expériences professionnelles.</h2>
+        </div>
+
+        <article class="xp xp-current reveal">
+          <div>
+            <div class="xp-meta">
+              <span class="xp-date">Depuis octobre 2026 · CDI</span>
+              <span class="status"><span class="status-dot" aria-hidden="true"></span>Poste actuel</span>
+            </div>
+            <h3>Axess Industries</h3>
+            <p class="xp-role">Commercial sédentaire B2B · mobilier d'atelier et de bureau métallique</p>
+            <p class="xp-desc">Axess Industries équipe les professionnels en matériel industriel : manutention, stockage, mobilier. J'y suis commercial sédentaire sur la gamme <strong>mobilier d'atelier et de bureau métallique</strong> (vestiaires, armoires, rangements), auprès d'une clientèle exclusivement professionnelle.</p>
+            <p class="xp-desc">Un premier poste qui me fait passer de la théorie à la pratique : maîtriser une gamme technique, chiffrer juste et construire une relation de confiance à distance, par téléphone et par e-mail.</p>
+            <h4 class="xp-subtitle">Outils du quotidien</h4>
+            <ul class="chips">
+              <li class="chip chip-accent">CRM</li>
+              <li class="chip">ERP et logiciel de devis</li>
+              <li class="chip">Téléphonie et messagerie</li>
+              <li class="chip">Site e-commerce Axess Industries</li>
+            </ul>
+          </div>
+          <div class="xp-missions">
+            <h4 class="xp-subtitle" style="margin-top:0">Mes missions</h4>
+            <ul class="list-rows">
+              <li><strong>Demandes de devis</strong>Analyse du besoin, chiffrage et relance, de la demande jusqu'à la commande.</li>
+              <li><strong>Conseil produit</strong>Orienter chaque client vers le vestiaire, l'armoire ou le rangement adapté à son usage et à ses contraintes.</li>
+              <li><strong>Suivi de portefeuille</strong>Accompagner les clients existants dans la durée et anticiper leurs prochains besoins.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="xp reveal">
+          <div>
+            <div class="xp-meta"><span class="xp-date">Été 2025</span></div>
+            <h3>One Shot Production</h3>
+            <p class="xp-role">Renfort technique, pyrotechnie et événementiel</p>
+            <p class="xp-desc">Quelques jours en renfort pour la conception et la mise en place de feux d'artifice sur plusieurs sites : <strong>Savines-le-Lac</strong>, <strong>Saint-Raphaël</strong> et le <strong>golf de Bayard</strong>, au-dessus de Gap. Une expérience rare au cœur de la logistique événementielle : rigueur, sécurité et travail en conditions réelles sur des sites publics.</p>
+            <ul class="chips">
+              <li class="chip chip-accent">Pyrotechnie</li>
+              <li class="chip">Événementiel</li>
+              <li class="chip">Logistique terrain</li>
+              <li class="chip">Travail en équipe</li>
+              <li class="chip">Gestion des risques</li>
+            </ul>
+          </div>
+          <div class="xp-media">
+            <img src="photo-feux.jpg" width="1000" height="563" loading="lazy" decoding="async" alt="Feux d'artifice tirés au-dessus d'un lac, été 2025">
+          </div>
+        </article>
+
+        <article class="xp reveal">
+          <div>
+            <div class="xp-meta"><span class="xp-date">Avril à juin 2025 · Stage BUT 2</span></div>
+            <h3>IUT de Toulon, département TC</h3>
+            <p class="xp-role">Chargé de projet événementiel</p>
+            <p class="xp-desc">Organisation complète de l'<strong>Assemblée des chefs de département TC</strong>, événement national réunissant plus d'une centaine de responsables pédagogiques. En équipe de 6 : faux journal télévisé multi-chaînes monté sur <strong>Adobe Premiere Pro</strong> (environ 20&nbsp;h de montage), parcours de visite de Toulon, livret d'accueil, signalétique et gestion des flux. Pilotage par matrice RACI et rétroplanning.</p>
+            <ul class="chips">
+              <li class="chip chip-accent">Gestion de projet</li>
+              <li class="chip">Adobe Premiere Pro</li>
+              <li class="chip">Événementiel</li>
+              <li class="chip">Communication</li>
+              <li class="chip">Travail en équipe</li>
+            </ul>
+          </div>
+          <div class="xp-media">
+            <img src="photo-iut.jpg" width="1536" height="768" loading="lazy" decoding="async" alt="Campus de l'IUT de Toulon">
+          </div>
+        </article>
+
+        <article class="xp no-media reveal">
+          <div>
+            <div class="xp-meta"><span class="xp-date">Janvier 2024 à janvier 2026</span></div>
+            <h3>SEMLORE, station des Orres (05)</h3>
+            <p class="xp-role">Employé polyvalent saisonnier</p>
+            <p class="xp-desc">Vente, conseil client et animation pendant les vacances scolaires, à la suite du stage. Interventions sur plusieurs postes selon les besoins, dans un environnement à fort volume de clientèle française et internationale : une vraie polyvalence commerciale en environnement touristique de montagne.</p>
+            <ul class="chips">
+              <li class="chip chip-accent">Vente</li>
+              <li class="chip">Accueil</li>
+              <li class="chip">Relation client</li>
+              <li class="chip">Tourisme et loisirs</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="xp no-media reveal">
+          <div>
+            <div class="xp-meta"><span class="xp-date">2 au 27 janvier 2024 · Stage BUT 1</span></div>
+            <h3>SEMLORE, station des Orres (05)</h3>
+            <p class="xp-role">Stagiaire commercial, stage de vente</p>
+            <p class="xp-desc">Premier stage en entreprise au sein de la Société d'économie mixte locale des Orres (chiffre d'affaires hiver 2022-2023 : 11&nbsp;M€). Immersion dans les techniques de vente en environnement touristique, compréhension de la stratégie commerciale d'un opérateur multiactivités et construction d'une première posture professionnelle.</p>
+            <ul class="chips">
+              <li class="chip">Vente terrain</li>
+              <li class="chip">Tourisme</li>
+              <li class="chip">Relation client</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="xp reveal">
+          <div>
+            <div class="xp-meta"><span class="xp-date">Décembre 2022 à août 2023 · 9 mois</span></div>
+            <h3>Finances Publiques, Embrun (05)</h3>
+            <p class="xp-role">Volontaire en service civique, DGFIP</p>
+            <p class="xp-desc">Accueil et accompagnement des usagers au <strong>Centre des Finances Publiques d'Embrun</strong> dans leurs démarches administratives. Positionné à la <strong>Maison France Services</strong> d'Embrun en avril et mai pour guider les contribuables dans leur déclaration d'impôts en ligne. Une première immersion dans l'univers fiscal, exigeante en rigueur et en pédagogie face à un public très varié. Mission valorisée par une lettre de recommandation de <em>Mme Colette Gaillard</em>, cheffe des impôts des entreprises.</p>
+            <ul class="chips">
+              <li class="chip chip-accent">Finances publiques</li>
+              <li class="chip">Médiation numérique</li>
+              <li class="chip">Service public</li>
+              <li class="chip">Accueil des usagers</li>
+            </ul>
+          </div>
+          <div class="xp-media">
+            <img src="photo-dgfip.jpg" width="1000" height="522" loading="lazy" decoding="async" alt="Façade du Centre des Finances Publiques d'Embrun">
+          </div>
+        </article>
+
+        <article class="xp reveal">
+          <div>
+            <div class="xp-meta"><span class="xp-date">Décembre 2021 à août 2023</span></div>
+            <h3>Le Refuge Étoilé, Les Orres (05)</h3>
+            <p class="xp-role">Agent polyvalent en restauration</p>
+            <p class="xp-desc">Service en salle, au bar et en cuisine les week-ends et pendant les vacances scolaires. Premier contact avec l'exigence du service client en montagne : endurance, réactivité et sens du détail, dans un cadre à fort volume.</p>
+            <ul class="chips">
+              <li class="chip">Restauration</li>
+              <li class="chip">Service client</li>
+              <li class="chip">Polyvalence</li>
+            </ul>
+          </div>
+          <div class="xp-media">
+            <img src="photo-refuge.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Façade en bois éclairée du Refuge Étoilé, de nuit">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Formation -->
+    <section class="section section-alt" id="formation" aria-labelledby="formation-titre">
+      <div class="wrap">
+        <div class="section-head section-head-left reveal">
+          <h2 class="headline" id="formation-titre">Formation.</h2>
+        </div>
+        <div class="grid-2">
+          <article class="card reveal">
+            <span class="xp-date">2023 à 2026</span>
+            <h3 style="margin-top:8px">BUT Techniques de Commercialisation</h3>
+            <p class="xp-role">IUT de Toulon, Université de Toulon · parcours MDEE</p>
+            <p class="xp-desc">Formation bac+3 en marketing, vente, marketing digital, e-business et entrepreneuriat. Deux stages, onze unités d'enseignement couvrant l'ensemble du cycle commercial. Finaliste du concours national <strong>Les Négociales 2025</strong> (36<sup>e</sup> édition).</p>
+            <ul class="chips" style="margin-top:20px">
+              <li class="chip chip-accent">Marketing</li>
+              <li class="chip chip-accent">Vente</li>
+              <li class="chip">Marketing digital</li>
+              <li class="chip">E-business</li>
+              <li class="chip">Entrepreneuriat</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <span class="xp-date">2019 à 2022</span>
+            <h3 style="margin-top:8px">Baccalauréat STMG, mention Bien</h3>
+            <p class="xp-role">Lycée Honoré Romane, Embrun (05) · option Mercatique</p>
+            <p class="xp-desc">Baccalauréat technologique Sciences et technologies du management et de la gestion, spécialité Mercatique. Obtenu avec mention Bien en 2022 : un premier diplôme qui a ancré mon orientation vers le commerce, le marketing et la gestion.</p>
+            <ul class="chips" style="margin-top:20px">
+              <li class="chip chip-accent">Mention Bien</li>
+              <li class="chip">Mercatique</li>
+              <li class="chip">Management</li>
+              <li class="chip">Gestion</li>
+            </ul>
+          </article>
+        </div>
+        <p class="reveal" style="margin-top:32px"><a class="link-more" href="formation.html">Voir le détail de la formation</a></p>
+      </div>
+    </section>
+
+    <!-- Compétences -->
+    <section class="section" id="competences" aria-labelledby="competences-titre">
+      <div class="wrap">
+        <div class="section-head section-head-left reveal">
+          <h2 class="headline" id="competences-titre">Compétences.</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+            <h3>Vente et négociation</h3>
+            <ul class="list-rows" style="margin-top:14px">
+              <li><strong>Négociation commerciale</strong>Finaliste national des Négociales 2025, simulations B2B face à des acheteurs professionnels.</li>
+              <li><strong>Argumentation et closing</strong>Découverte des besoins, traitement des objections, conclusion de la vente.</li>
+              <li><strong>Prospection commerciale</strong>Campagnes d'appels et prospection digitale, gestion des objections à froid.</li>
+              <li><strong>Relation et fidélisation client</strong>Suivi, gestion des demandes et relances en environnement à fort volume.</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+            <h3>Communication et relationnel</h3>
+            <ul class="list-rows" style="margin-top:14px">
+              <li><strong>Écoute active</strong>Comprendre les besoins réels de l'interlocuteur avant de construire un argumentaire.</li>
+              <li><strong>Aisance relationnelle</strong>Forgée au contact de publics variés : clients, professionnels, institutions.</li>
+              <li><strong>Prise de parole en public</strong>Présentations devant jury, pitchs, finale nationale face à un acheteur professionnel.</li>
+              <li><strong>Esprit d'équipe</strong>Projets collectifs en équipe de 4 à 6 personnes sous délais serrés.</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></span>
+            <h3>Organisation et outils</h3>
+            <ul class="list-rows" style="margin-top:14px">
+              <li><strong>Rigueur et gestion du stress</strong>Transformer la pression en concentration, éprouvé en compétition nationale.</li>
+              <li><strong>Gestion de projet</strong>Pilotage d'événements par matrice RACI et rétroplanning, en autonomie.</li>
+              <li><strong>Outils</strong>Pack Office, Google Workspace, Canva, WordPress, CRM.</li>
+              <li><strong>Anglais C1</strong>Certifié EFSET après un séjour à Malte avec EF Education First.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Négociales -->
+    <section class="section section-dark" id="realisation" aria-labelledby="realisation-titre">
+      <div class="wrap">
+        <div class="center reveal">
+          <p class="eyebrow" style="color:#a1a1a6">Réalisation marquante · 36<sup>e</sup> édition · Nancy</p>
+          <h2 class="headline" id="realisation-titre">Les Négociales 2025.</h2>
+        </div>
+        <p class="big-number grad-text center reveal" style="margin:clamp(40px,6vw,72px) auto 0;width:fit-content">Top&nbsp;4&nbsp;%</p>
+        <p class="lead center wrap-text reveal" style="margin-top:28px">Parmi les <strong>6&nbsp;000 candidats</strong> inscrits partout en France, <strong>600 ont été sélectionnés</strong> pour la grande finale à Nancy. J'en faisais partie, classé <strong>212<sup>e</sup></strong> : un résultat qui place dans le <strong>top 4&nbsp;% des négociateurs étudiants de France</strong>, obtenu face à des acheteurs professionnels, sous haute pression.</p>
+
+        <div class="media-pair reveal" style="margin-top:clamp(56px,7vw,88px)">
+          <figure>
+            <div class="media">
+              <img src="photo-negociales-nancy.jpg" width="1800" height="1350" loading="lazy" decoding="async"
+                   alt="L'équipe de l'IUT de Toulon devant le mur des Négociales, finale nationale à Nancy en 2025">
+            </div>
+            <figcaption class="caption">L'équipe de l'IUT de Toulon en finale nationale, Nancy 2025.</figcaption>
+          </figure>
+          <figure>
+            <div class="media">
+              <img src="photo-negociales-prepa.jpg" width="568" height="1008" loading="lazy" decoding="async"
+                   alt="Étudiants en préparation avant leur passage devant le jury, ordinateur portable au premier plan">
+            </div>
+            <figcaption class="caption">Préparation avant le passage devant le jury.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projet -->
+    <section class="section" id="projet" aria-labelledby="projet-titre">
+      <div class="wrap">
+        <div class="section-head section-head-left reveal">
+          <h2 class="headline" id="projet-titre">Projet professionnel.</h2>
+        </div>
+        <div class="grid-2">
+          <article class="card reveal">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+            <h3>Commercial sédentaire B2B, Axess Industries</h3>
+            <p class="xp-desc">À l'issue de mon BUT TC, j'occupe un poste de <strong>commercial sédentaire B2B en CDI chez Axess Industries</strong>. Sur la gamme mobilier d'atelier et de bureau métallique, j'y mets en pratique au quotidien le conseil, le chiffrage et la relation client développés en formation et sur le terrain. Pleinement investi dans mon poste, je reste ouvert à la discussion et aux opportunités.</p>
+          </article>
+          <article class="card reveal">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+            <h3>Séjour linguistique à Malte, EF Education First</h3>
+            <p class="xp-desc">Du <strong>5 juillet au 29 août 2026</strong>, cours d'anglais intensifs et travail sur place à Malte avec <strong>EF Education First</strong>. Résultat : niveau <strong>C1 certifié EFSET</strong> le 14 août 2026, un atout pour tout poste commercial en contact avec une clientèle internationale.</p>
+            <p style="margin-top:16px"><a class="link-more" href="Certificat-EFSET-C1.pdf" target="_blank" rel="noopener">Voir le certificat</a></p>
+          </article>
+        </div>
+        <ul class="chips reveal" style="margin-top:28px">
+          <li class="chip chip-accent">En CDI · Axess Industries</li>
+          <li class="chip">Commercial B2B</li>
+          <li class="chip">Région PACA</li>
+          <li class="chip">À l'écoute des opportunités</li>
+          <li class="chip">Anglais C1 · certifié EFSET</li>
+        </ul>
+
+        <figure class="reveal" style="margin-top:clamp(56px,7vw,88px)">
+          <div class="media media-wide">
+            <img src="photo-malte.jpg" width="1350" height="1800" loading="lazy" decoding="async"
+                 alt="Crique aux eaux turquoise de St Peter's Pool, à Malte">
+          </div>
+          <figcaption class="caption center">St Peter's Pool, Malte. Curiosité et ouverture au monde.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- En dehors du travail -->
+    <section class="section section-alt no-print" id="ailleurs" aria-labelledby="ailleurs-titre" style="padding-inline:0">
+      <div class="gallery-head reveal">
+        <p class="eyebrow">En dehors du travail</p>
+        <h2 class="headline" id="ailleurs-titre">Ce qui me ressemble.</h2>
+        <p class="lead" style="margin-top:18px">Randonnée, mer, voyages et sport : <strong>ce qui me ressource</strong>, entre le Var et les Hautes-Alpes.</p>
+      </div>
+      <div class="gallery reveal" data-gallery>
+        <div class="gallery-track" tabindex="0" role="region" aria-label="Photos personnelles, faire défiler horizontalement">
+          <figure class="gallery-item">
+            <div class="gallery-media"><img src="photo-coudon.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Nathan Livingstone en selfie au sommet du mont Coudon, avec Toulon et la rade en contrebas"></div>
+            <figcaption><strong>Randonnée</strong><span>Au sommet du Coudon, au-dessus de Toulon.</span></figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <div class="gallery-media"><img src="photo-cote-pradet.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Rochers rouges et mer agitée sur la côte du Pradet"></div>
+            <figcaption><strong>Le littoral varois</strong><span>Les rochers rouges de la côte du Pradet.</span></figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <div class="gallery-media"><img src="photo-iles-hyeres.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Vue depuis un bateau au mouillage dans une crique aux eaux vertes près de Porquerolles"></div>
+            <figcaption><strong>En mer</strong><span>Au mouillage près de Porquerolles.</span></figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <div class="gallery-media"><img src="photo-velodrome.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Tribunes et pelouse du stade Vélodrome illuminées un soir de match"></div>
+            <figcaption><strong>Supporter</strong><span>Un soir de match au Vélodrome, à Marseille.</span></figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <div class="gallery-media"><img src="photo-maroc.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Paysage du Moyen Atlas marocain avec villages de terre, prairies vertes et montagnes"></div>
+            <figcaption><strong>Voyage</strong><span>Le Moyen Atlas, au Maroc, au printemps 2026.</span></figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <div class="gallery-media"><img src="photo-lisbonne-chateau.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Remparts du château Saint-Georges à Lisbonne, drapeaux portugais au vent"></div>
+            <figcaption><strong>Voyage</strong><span>Le château Saint-Georges, à Lisbonne, juin 2026.</span></figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <div class="gallery-media"><img src="photo-hyeres-soir.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Coucher de soleil sur la mer calme à Hyères, avec la silhouette de la presqu'île"></div>
+            <figcaption><strong>La mer</strong><span>Fin de journée à Hyères.</span></figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <div class="gallery-media"><img src="photo-coucher-var.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Coucher de soleil orangé sur les collines et la mer dans le Var"></div>
+            <figcaption><strong>Le Var</strong><span>Coucher de soleil sur la côte varoise.</span></figcaption>
+          </figure>
+        </div>
+        <div class="gallery-nav">
+          <button class="glass glass-btn glass-icon" type="button" data-dir="-1" aria-label="Photo précédente"><svg viewBox="0 0 8 14" aria-hidden="true"><path d="M7 1L1 7l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="glass glass-btn glass-icon" type="button" data-dir="1" aria-label="Photo suivante"><svg viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section no-print" aria-labelledby="contact-titre">
+      <div class="section-head reveal" style="margin-bottom:0">
+        <h2 class="headline" id="contact-titre">Parlons-en.</h2>
+        <p class="lead">Une question, un échange professionnel ou une opportunité : je vous réponds sous 48&nbsp;h.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="contact.html">Me contacter</a>
+          <a class="link-more" href="CV-Nathan-Livingstone.pdf" download>Télécharger le CV</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="gfoot">
+    <div class="gfoot-inner">
+      <p class="gfoot-note">Portfolio de Nathan Livingstone, commercial B2B chez Axess Industries et diplômé d'un BUT Techniques de Commercialisation à l'IUT de Toulon.</p>
+      <ul class="gfoot-nav">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="formation.html">Formation</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="CV-Nathan-Livingstone.pdf" download>CV</a></li>
+        <li><a href="https://www.linkedin.com/in/nathan-livingstone-0997a12a3" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+      <div class="gfoot-legal">
+        <span>© <span data-year>2026</span> Nathan Livingstone. Tous droits réservés.</span>
+        <span>La Garde, Var · France</span>
       </div>
     </div>
-  </section>
-
-  <div class="breadcrumbs">
-    <a href="index.html">Accueil</a><span class="separator">›</span>
-    <span>Profil</span>
-  </div>
-
-  <div class="profil-outer">
-
-    <!-- ══════════════════════════════
-         SIDEBAR
-    ══════════════════════════════ -->
-    <div class="profil-card-strip fade-in">
-
-      <!-- COL 1 — Identité -->
-      <div class="sid-identity">
-        <div class="sid-name">Nathan<br><span>Livingstone</span></div>
-        <div class="sid-title">Commercial<br>Vente & Relation Client</div>
-        <div class="sid-avail">
-          <span class="avail-dot"></span>
-          En poste · Axess Industries
-        </div>
-      </div>
-
-      <!-- COL 2 — Contact + Langues -->
-      <div class="profil-card-details">
-      <div class="sidebar-block">
-        <div class="sidebar-label">Contact</div>
-        <div class="contact-item">
-          <div class="contact-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.5 12.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.41 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.29 6.29l1.28-1.28a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          </div>
-          <span>06 45 20 77 86</span>
-        </div>
-        <div class="contact-item">
-          <div class="contact-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          </div>
-          <a href="mailto:livingstonenat@gmail.com">livingstonenat@gmail.com</a>
-        </div>
-        <div class="contact-item">
-          <div class="contact-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-          </div>
-          <span>La Garde, Var (83)</span>
-        </div>
-        <div class="contact-item">
-          <div class="contact-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
-          </div>
-          <span>Né le 24 novembre 2004 · 21 ans</span>
-        </div>
-      </div>
-
-      <!-- Langues -->
-      <div class="sidebar-block">
-        <div class="sidebar-label">Langues</div>
-        <div class="lang-row">
-          <span class="lang-row-name">Français</span>
-          <span class="lang-badge">Natif</span>
-        </div>
-        <div class="lang-row">
-          <span class="lang-row-name">Anglais</span>
-          <span class="lang-badge">C1</span>
-        </div>
-        <a href="Certificat-EFSET-C1.pdf" target="_blank" style="display:inline-flex;align-items:center;gap:.35rem;margin-top:.5rem;font-size:.65rem;font-weight:600;color:var(--indigo);text-decoration:none;">
-          <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
-          Certificat EFSET C1
-        </a>
-      </div>
-
-      </div><!-- /profil-card-details -->
-
-      <!-- COL 3 — Compétences + Intérêts -->
-      <div class="profil-card-extra">
-      <div class="sidebar-block">
-        <div class="sidebar-label">Compétences clés</div>
-        <div class="skill-chips">
-          <span class="skill-chip">Négociation B2B</span>
-          <span class="skill-chip">Marketing stratégique</span>
-          <span class="skill-chip">SEO & Audit digital</span>
-          <span class="skill-chip">Vente conseil</span>
-          <span class="skill-chip">Développement commercial</span>
-          <span class="skill-chip">CRM</span>
-          <span class="skill-chip">Gestion de projet</span>
-          <span class="skill-chip">Pack Office</span>
-          <span class="skill-chip">Canva</span>
-          <span class="skill-chip">WordPress</span>
-          <span class="skill-chip">Relation client</span>
-          <span class="skill-chip">Événementiel</span>
-        </div>
-      </div>
-
-      <!-- Centres d'intérêt -->
-      <div class="sidebar-block">
-        <div class="sidebar-label">Centres d'intérêt</div>
-        <div class="interest-row">
-          <span class="interest-dot"></span>
-          <span><strong>Sport</strong> — ski, vélo, randonnée, natation, musculation</span>
-        </div>
-        <div class="interest-row">
-          <span class="interest-dot"></span>
-          <span><strong>Informatique</strong> — assemblage PC, nouvelles technologies</span>
-        </div>
-        <div class="interest-row">
-          <span class="interest-dot"></span>
-          <span><strong>Finance & marchés</strong> — investissement, marchés financiers</span>
-        </div>
-        <div class="interest-row">
-          <span class="interest-dot"></span>
-          <span><strong>Voyages</strong> — séjour linguistique à Malte, été 2026 (EF Education)</span>
-        </div>
-      </div>
-
-      </div><!-- /profil-card-extra -->
-
-    </div><!-- /profil-card-strip -->
-
-    <!-- ══════════════════════════════
-         MAIN
-    ══════════════════════════════ -->
-    <main class="profil-main">
-
-      <!-- Bouton imprimer -->
-      <div class="profil-actions">
-        <a href="CV-Nathan-Livingstone.pdf" download class="btn-cv">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
-          Télécharger mon CV
-        </a>
-        <button class="btn-print" onclick="window.print()">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
-          Imprimer la page
-        </button>
-      </div>
-
-      <!-- Bande d'identité -->
-      <div class="identity-strip fade-in">
-        <div class="id-stat">
-          <div class="id-val"><span data-count="21">21</span> <span style="font-size:.9rem">ans</span></div>
-          <div class="id-label">La Garde · Var (83)</div>
-        </div>
-        <div class="id-stat">
-          <div class="id-val" style="font-size:1.2rem">BUT TC</div>
-          <div class="id-label">Parcours MDEE · IUT Toulon</div>
-        </div>
-        <div class="id-stat">
-          <div class="id-val" style="font-size:1.15rem"><span class="gold">Top 4%</span></div>
-          <div class="id-label">Négociales 2025 · 6 000 candidats</div>
-        </div>
-        <div class="id-stat">
-          <div class="id-val"><span class="gold" style="font-size:1rem">Commercial</span></div>
-          <div class="id-label">Vente & Relation Client</div>
-        </div>
-      </div>
-
-      <!-- ─── Présentation ─── -->
-      <div class="profil-section fade-in" id="presentation">
-        <div class="section-title">Présentation</div>
-        <div class="intro-card">
-          <p>Titulaire d'un Baccalauréat STMG <strong>mention Bien</strong>, j'ai obtenu en 2026 un <strong>BUT Techniques de Commercialisation</strong> à l'IUT de Toulon, spécialité <strong>Marketing Digital, E-business & Entrepreneuriat</strong>. Trois ans de formation intensive combinant projets réels, stages professionnels et concours nationaux m'ont donné une vision complète du cycle commercial — de l'analyse de marché à la négociation B2B.</p>
-          <p>Je suis aujourd'hui <strong>commercial B2B en CDI chez Axess Industries</strong>, en vente et en relation client. Une voie qui réunit mon goût du contact, mon sens du résultat et la rigueur que j'ai développée depuis mon Service Civique aux Finances Publiques — je reste à l'écoute des échanges et des opportunités, dans tous les secteurs.</p>
-          <div class="quality-row">
-            <span class="quality-tag">Ambitieux</span>
-            <span class="quality-tag">Logique</span>
-            <span class="quality-tag">Honnête</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- ─── Photo de ville — Toulon, ma ville d'études ─── -->
-      <div class="fade-in" style="margin-bottom:3rem;border-radius:var(--radius-xl);overflow:hidden;position:relative;aspect-ratio:21/8;">
-        <img src="photo-toulon.jpg" alt="Vue panoramique de Toulon — ville d'études de Nathan Livingstone"
-             style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" decoding="async">
-        <div style="position:absolute;bottom:1.2rem;left:1.4rem;background:rgba(255,255,255,.9);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:50px;padding:.35rem 1rem;display:inline-flex;align-items:center;gap:.5rem;box-shadow:0 8px 20px rgba(21,22,44,.12);">
-          <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#FF6452" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-          <span style="font-family:var(--font-body);font-size:.65rem;font-weight:700;letter-spacing:.06em;color:var(--indigo);">Toulon · Var · IUT de Toulon</span>
-        </div>
-      </div>
-
-      <!-- ─── Recommandations — moment éditorial ─── -->
-      <div class="profil-section fade-in stagger-1">
-        <div class="reco-grid">
-          <div class="reco-block">
-            <p class="reco-quote">Nathan a fait preuve d'une grande rigueur, d'une réelle capacité d'écoute et d'un sens du service qui ont marqué l'ensemble de l'équipe — qualités que je rencontre rarement chez un volontaire de cet âge.</p>
-            <div class="reco-cite">
-              <span class="reco-cite-name">Mme Colette Gaillard</span>
-              <span class="reco-cite-divider" aria-hidden="true"></span>
-              <span class="reco-cite-role">Cheffe des impôts des entreprises · DGFIP Embrun</span>
-            </div>
-            <p style="font-size:.72rem;color:var(--ink-faint);margin:.9rem 0 0;position:relative;z-index:1;">
-              Extrait de la lettre de recommandation originale —
-              <a href="contact.html" style="color:var(--indigo);text-decoration:none;font-weight:700;">disponible sur demande</a>
-            </p>
-          </div>
-          <div class="reco-block">
-            <p class="reco-quote">Par ses qualités en conseil à la clientèle et sa probité, il s'est imposé comme un élément de confiance sur qui j'ai pu compter non plus comme stagiaire, mais en tant que salarié. Nathan est un garçon ambitieux et particulièrement motivé par la poursuite de ses objectifs académiques et professionnels.</p>
-            <div class="reco-cite">
-              <span class="reco-cite-name">Julien Morelli</span>
-              <span class="reco-cite-divider" aria-hidden="true"></span>
-              <span class="reco-cite-role">Responsable des activités de loisirs · SEMLORE, Les Orres</span>
-            </div>
-            <p style="font-size:.72rem;color:var(--ink-faint);margin:.9rem 0 0;position:relative;z-index:1;">
-              Extrait de la lettre de recommandation originale —
-              <a href="contact.html" style="color:var(--indigo);text-decoration:none;font-weight:700;">disponible sur demande</a>
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- ─── Expériences ─── -->
-      <div class="profil-section fade-in stagger-1" id="parcours">
-        <div class="section-title">Expériences professionnelles</div>
-        <div class="timeline">
-
-          <div class="tl-item">
-            <div class="tl-dot"></div>
-            <div class="tl-header">
-              <div class="tl-company">Axess Industries</div>
-              <div class="tl-date">Depuis oct. 2026 · CDI</div>
-            </div>
-            <div class="tl-role">Commercial B2B</div>
-            <p class="tl-desc" style="margin:0 0 .65rem;">Commercial B2B en CDI au sein d'Axess Industries : vente auprès d'une clientèle professionnelle, négociation et relation client, dans la continuité de ma formation BUT TC et de mes expériences de terrain.</p>
-            <div class="tl-tags">
-              <span class="tl-tag accent">Vente B2B</span>
-              <span class="tl-tag">Négociation</span>
-              <span class="tl-tag">Relation client</span>
-            </div>
-          </div>
-
-          <div class="tl-item">
-            <div class="tl-dot"></div>
-            <div class="tl-header">
-              <div class="tl-company">One Shot Production</div>
-              <div class="tl-date">Été 2025</div>
-            </div>
-            <div class="tl-role">Renfort technique — Pyrotechnie & événementiel</div>
-            <div class="tl-media-row">
-              <div style="flex:1;min-width:0;">
-                <p class="tl-desc" style="margin:0 0 .65rem;">Quelques jours en renfort pour la conception et la mise en place de feux d'artifices sur plusieurs sites : <strong>Savines-le-Lac</strong>, <strong>Saint-Raphaël</strong> et le <strong>Golf de Bayard</strong> (au-dessus de Gap). Une expérience rare au cœur de la logistique événementielle pyrotechnique — rigueur, sécurité et travail en conditions réelles sur des sites publics à fort impact visuel.</p>
-                <div class="tl-tags">
-                  <span class="tl-tag accent">Pyrotechnie</span>
-                  <span class="tl-tag">Événementiel</span>
-                  <span class="tl-tag">Logistique terrain</span>
-                  <span class="tl-tag">Travail en équipe</span>
-                  <span class="tl-tag">Gestion des risques</span>
-                </div>
-              </div>
-              <div class="tl-media-thumb">
-                <img src="photo-feux.jpg" alt="Feux d'artifices — One Shot Production, été 2026"
-                     style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" decoding="async">
-              </div>
-            </div>
-          </div>
-
-          <div class="tl-item">
-            <div class="tl-dot"></div>
-            <div class="tl-header">
-              <div class="tl-company">IUT de Toulon — Département TC</div>
-              <div class="tl-date">Avr. → Juin 2025</div>
-            </div>
-            <div class="tl-role">Chargé de projet événementiel — Stage BUT 2</div>
-            <div class="tl-media-row">
-              <div style="flex:1;min-width:0;">
-                <p class="tl-desc" style="margin:0 0 .65rem;">Organisation complète de l'<strong>Assemblée des Chefs de Département TC</strong>, événement national réunissant plus d'une centaine de responsables pédagogiques de toute la France. En équipe de 6 : réalisation d'un faux journal télévisé multi-chaînes monté sur <strong>Adobe Premiere Pro</strong> (~20h de montage), parcours de visite guidée de Toulon, livret d'accueil, signalétique et gestion des flux. Pilotage via matrice RACI et rétroplanning.</p>
-                <div class="tl-tags">
-                  <span class="tl-tag accent">Gestion de projet</span>
-                  <span class="tl-tag">Adobe Premiere Pro</span>
-                  <span class="tl-tag">Événementiel</span>
-                  <span class="tl-tag">Communication</span>
-                  <span class="tl-tag">Travail en équipe</span>
-                </div>
-              </div>
-              <div class="tl-media-thumb">
-                <img src="photo-iut.jpg" alt="Campus de l'IUT de Toulon — cadre de ma formation BUT TC"
-                     style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" decoding="async">
-              </div>
-            </div>
-          </div>
-
-          <div class="tl-item">
-            <div class="tl-dot"></div>
-            <div class="tl-header">
-              <div class="tl-company">SEMLORE — Station des Orres (05)</div>
-              <div class="tl-date">Janv. 2024 → Aujourd'hui</div>
-            </div>
-            <div class="tl-role">Employé polyvalent saisonnier</div>
-            <p class="tl-desc">Vente, conseil client et animation lors des vacances scolaires, à la suite du stage. Interventions polyvalentes sur plusieurs postes selon les besoins opérationnels, dans un environnement à fort volume de clientèle française et internationale. Développement d'une vraie polyvalence commerciale en environnement touristique de montagne.</p>
-            <div class="tl-tags">
-              <span class="tl-tag accent">Vente</span>
-              <span class="tl-tag">Accueil</span>
-              <span class="tl-tag">Relation client</span>
-              <span class="tl-tag">Tourisme & loisirs</span>
-            </div>
-          </div>
-
-          <div class="tl-item">
-            <div class="tl-dot"></div>
-            <div class="tl-header">
-              <div class="tl-company">SEMLORE — Station des Orres (05)</div>
-              <div class="tl-date">2 → 27 janv. 2024 · 1 mois</div>
-            </div>
-            <div class="tl-role">Stagiaire commercial — Stage de vente BUT 1</div>
-            <p class="tl-desc">Premier stage en entreprise au sein de la Société d'Économie Mixte Locale des Orres (CA hiver 22/23 : 11 M€). Immersion dans les techniques de vente en environnement touristique de montagne, compréhension de la stratégie commerciale d'un opérateur multiactivités et construction d'une première posture professionnelle.</p>
-            <div class="tl-tags">
-              <span class="tl-tag">Vente terrain</span>
-              <span class="tl-tag">Tourisme</span>
-              <span class="tl-tag">Relation client</span>
-            </div>
-          </div>
-
-          <div class="tl-item">
-            <div class="tl-dot"></div>
-            <div class="tl-header">
-              <div class="tl-company">Direction Générale des Finances Publiques — Embrun (05)</div>
-              <div class="tl-date">Déc. 2022 → Août 2023 · 9 mois</div>
-            </div>
-            <div class="tl-role">Volontaire en Service Civique</div>
-            <div class="tl-media-row">
-              <div style="flex:1;min-width:0;">
-                <p class="tl-desc" style="margin:0 0 .65rem;">Accueil et accompagnement des usagers au <strong>Centre des Finances Publiques d'Embrun</strong> dans leurs démarches administratives. Positionné à la <strong>Maison France Services</strong> d'Embrun en avril-mai pour guider les contribuables lors de leur déclaration d'impôts en ligne. Première immersion dans l'univers financier et fiscal — exigence de rigueur et de pédagogie face à un public très hétérogène. Mission valorisée par une lettre de recommandation de <em>Mme Colette Gaillard</em>, cheffe des impôts des entreprises.</p>
-                <div class="tl-tags">
-                  <span class="tl-tag accent">Finances publiques</span>
-                  <span class="tl-tag">Médiation numérique</span>
-                  <span class="tl-tag">Service public</span>
-                  <span class="tl-tag">Accueil usagers</span>
-                </div>
-              </div>
-              <div class="tl-media-thumb">
-                <img src="photo-dgfip.jpg" alt="Centre des Finances Publiques d'Embrun — lieu de mon Service Civique"
-                     style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" decoding="async">
-              </div>
-            </div>
-          </div>
-
-          <div class="tl-item">
-            <div class="tl-dot"></div>
-            <div class="tl-header">
-              <div class="tl-company">Le Refuge Étoilé — Les Orres (05)</div>
-              <div class="tl-date">Déc. 2021 → Août 2023</div>
-            </div>
-            <div class="tl-role">Agent polyvalent en restauration</div>
-            <div class="tl-media-row">
-              <div style="flex:1;min-width:0;">
-                <p class="tl-desc" style="margin:0 0 .65rem;">Service en salle, bar et cuisine les week-ends et lors des vacances scolaires. Premier contact avec l'exigence du service client en environnement de montagne — endurance, réactivité et sens du détail dans un cadre à fort volume et sous pression.</p>
-                <div class="tl-tags">
-                  <span class="tl-tag">Restauration</span>
-                  <span class="tl-tag">Service client</span>
-                  <span class="tl-tag">Polyvalence</span>
-                </div>
-              </div>
-              <div class="tl-media-thumb">
-                <img src="photo-refuge.jpg" alt="Le Refuge Étoilé — Les Orres, établissement où j'ai travaillé"
-                     style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" decoding="async">
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- ─── Formation ─── -->
-      <div class="profil-section fade-in stagger-2">
-        <div class="section-title">Formation</div>
-        <div class="timeline">
-
-          <div class="tl-item">
-            <div class="tl-dot"></div>
-            <div class="tl-header">
-              <div class="tl-company">IUT de Toulon — Université de Toulon</div>
-              <div class="tl-date">2023 → 2026</div>
-            </div>
-            <div class="tl-role">BUT Techniques de Commercialisation — Parcours MDEE</div>
-            <p class="tl-desc">Formation bac+3 spécialisée en marketing, vente, marketing digital et e-business & entrepreneuriat. Deux stages professionnels, 11 unités d'enseignement couvrant l'ensemble du cycle commercial. Finaliste au concours national <strong>Les Négociales 2025</strong> (36ème édition).</p>
-            <div class="tl-tags">
-              <span class="tl-tag accent">Marketing</span>
-              <span class="tl-tag accent">Vente</span>
-              <span class="tl-tag">Marketing digital</span>
-              <span class="tl-tag">E-business</span>
-              <span class="tl-tag">Entrepreneuriat</span>
-            </div>
-          </div>
-
-          <div class="tl-item">
-            <div class="tl-dot"></div>
-            <div class="tl-header">
-              <div class="tl-company">Lycée Honoré Romane — Embrun (05)</div>
-              <div class="tl-date">2019 → 2022</div>
-            </div>
-            <div class="tl-role">Baccalauréat STMG — Option Mercatique &nbsp;·&nbsp; <span style="color:var(--coral-600);font-weight:700">Mention Bien</span></div>
-            <p class="tl-desc">Baccalauréat Technologique Sciences et Technologies du Management et de la Gestion, spécialité Mercatique. Obtenu avec mention Bien en 2022 — premier diplôme ancrant une orientation résolue vers le commerce, le marketing et la gestion.</p>
-            <div class="tl-tags">
-              <span class="tl-tag accent">Mention Bien</span>
-              <span class="tl-tag">Mercatique</span>
-              <span class="tl-tag">Management</span>
-              <span class="tl-tag">Gestion</span>
-            </div>
-          </div>
-
-        </div>
-        <a href="formation.html" style="display:inline-flex;align-items:center;gap:.5rem;margin-top:1.4rem;font-size:.78rem;font-weight:700;color:var(--indigo);text-decoration:none;">
-          Voir le détail de ma formation (UE, stages)
-          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </a>
-      </div>
-
-      <!-- ─── Compétences ─── -->
-      <div class="profil-section fade-in stagger-3" id="competences">
-        <div class="section-title">Compétences</div>
-        <div class="comp-grid">
-
-          <div class="comp-card">
-            <div class="comp-card-header">
-              <div class="comp-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-              </div>
-              <h3>Vente & négociation</h3>
-            </div>
-            <ul class="comp-list">
-              <li><strong>Négociation commerciale</strong> — finaliste national Les Négociales 2025, simulations B2B face à des acheteurs professionnels.</li>
-              <li><strong>Argumentation & closing</strong> — découverte des besoins, traitement des objections, conclusion de la vente en entretiens réels.</li>
-              <li><strong>Prospection commerciale</strong> — campagnes d'appels et de prospection digitale, gestion des objections à froid.</li>
-              <li><strong>Relation & fidélisation client</strong> — suivi de portefeuille, gestion des demandes et relances en environnement à fort volume.</li>
-            </ul>
-          </div>
-
-          <div class="comp-card">
-            <div class="comp-card-header">
-              <div class="comp-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-              </div>
-              <h3>Communication & relationnel</h3>
-            </div>
-            <ul class="comp-list">
-              <li><strong>Écoute active</strong> — comprendre les besoins réels de l'interlocuteur avant de construire un argumentaire.</li>
-              <li><strong>Aisance relationnelle</strong> — forgée au contact de publics variés : clients, professionnels, institutions.</li>
-              <li><strong>Prise de parole en public</strong> — présentations jury, pitchs, finale nationale face à un acheteur professionnel.</li>
-              <li><strong>Esprit d'équipe</strong> — projets collectifs en équipe de 4 à 6 personnes sous délais serrés.</li>
-            </ul>
-          </div>
-
-          <div class="comp-card">
-            <div class="comp-card-header">
-              <div class="comp-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
-              </div>
-              <h3>Organisation & outils</h3>
-            </div>
-            <ul class="comp-list">
-              <li><strong>Rigueur & gestion du stress</strong> — transformer la pression en concentration, éprouvé en compétition nationale.</li>
-              <li><strong>Gestion de projet</strong> — pilotage d'événements via matrice RACI et rétroplanning, en autonomie.</li>
-              <li><strong>Outils</strong> — Pack Office, Google Workspace, Canva, WordPress, CRM.</li>
-              <li><strong>Anglais C1</strong> — certifié EFSET, séjour professionnel à Malte (EF Education First).</li>
-            </ul>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- ─── Réalisation ─── -->
-      <div class="profil-section fade-in stagger-3" id="realisation">
-        <div class="section-title">Réalisation marquante</div>
-        <div class="achievement-card">
-          <div style="text-align:center;">
-            <div style="font-family:var(--font-body);font-size:.58rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:.1rem;">TOP</div>
-            <div class="ach-rank" style="line-height:1.05;">4%</div>
-            <div class="ach-rank-sub" style="margin-top:.2rem;">des 6 000 candidats</div>
-            <div style="width:30px;height:1px;background:rgba(255,255,255,.3);margin:.75rem auto;"></div>
-            <div style="font-family:var(--font-display);font-size:1.55rem;font-weight:700;color:var(--white);line-height:1;"><span data-count="212">212</span><sup style="font-size:.55em;vertical-align:super;">e</sup></div>
-            <div class="ach-rank-sub" style="margin-top:.2rem;">sur 600 finalistes</div>
-          </div>
-          <div>
-            <span class="ach-badge">Concours national · 36ème édition · Nancy · 2025</span>
-            <div class="ach-title">Les Négociales</div>
-            <p class="ach-desc">Parmi les <strong>6 000 candidats</strong> inscrits à travers la France, <strong>600 ont été sélectionnés</strong> pour la grande finale à Nancy — et j'en faisais partie, classé <strong>212e</strong>. Un résultat qui place dans le <strong>Top 4% des négociateurs étudiants de France 2025</strong>, obtenu face à des acheteurs professionnels dans un format de compétition sous haute pression.</p>
-          </div>
-        </div>
-
-        <div class="neg-photo-grid">
-          <div class="fade-in stagger-4" style="border-radius:var(--radius-xl);overflow:hidden;position:relative;aspect-ratio:16/9;">
-            <img src="photo-negociales-nancy.jpg" alt="Équipe IUT de Toulon à la finale nationale Les Négociales, Nancy 2025"
-                 style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" decoding="async">
-            <div style="position:absolute;bottom:1.2rem;left:1.4rem;background:rgba(255,255,255,.9);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:50px;padding:.35rem 1rem;display:inline-flex;align-items:center;gap:.5rem;box-shadow:0 8px 20px rgba(21,22,44,.12);">
-              <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#FF6452" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 15.09 8.26 22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <span style="font-family:var(--font-body);font-size:.65rem;font-weight:700;letter-spacing:.06em;color:var(--indigo);">Équipe IUT Toulon · Finale nationale · Nancy 2025</span>
-            </div>
-          </div>
-          <div class="fade-in stagger-4" style="border-radius:var(--radius-xl);overflow:hidden;position:relative;aspect-ratio:9/16;">
-            <img src="photo-negociales-prepa.jpg" alt="Préparation en équipe avant un passage devant le jury, finale des Négociales à Nancy"
-                 style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </div>
-
-      <!-- ─── Projet professionnel ─── -->
-      <div class="profil-section fade-in stagger-4">
-        <div class="section-title">Projet professionnel</div>
-        <div class="project-card">
-          <div class="project-items">
-
-            <div class="project-item">
-              <div class="project-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-              </div>
-              <div class="project-content">
-                <div class="project-name">Commercial en CDI — Axess Industries</div>
-                <p class="project-desc">À l’issue de mon BUT TC, j’occupe un poste de <strong>commercial B2B en CDI chez Axess Industries</strong>. J’y mets en pratique au quotidien la négociation, le sens du résultat et la relation client développés en formation et sur le terrain. Pleinement investi dans mon poste actuel, je reste ouvert à la discussion et aux opportunités.</p>
-              </div>
-            </div>
-
-            <div class="project-item">
-              <div class="project-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-              </div>
-              <div class="project-content">
-                <div class="project-name">Séjour linguistique à Malte — EF Education First</div>
-                <p class="project-desc">Du <strong>5 juillet au 29 août 2026</strong>, je suis parti à Malte avec l'école <strong>EF Education First</strong> pour suivre des cours d'anglais intensifs et travailler sur place. Résultat : niveau <strong>C1 certifié EFSET</strong> (14/08/2026) — un atout pour tout poste commercial en contact avec une clientèle internationale. <a href="Certificat-EFSET-C1.pdf" target="_blank" style="color:var(--indigo);text-decoration:none;font-weight:700;">Voir le certificat</a>.</p>
-              </div>
-            </div>
-
-          </div>
-          <div class="pp-tags">
-            <span class="pp-tag">En CDI · Axess Industries</span>
-            <span class="pp-tag">Commercial B2B</span>
-            <span class="pp-tag">Région PACA</span>
-            <span class="pp-tag">À l'écoute des opportunités</span>
-            <span class="pp-tag">Malte · EF Education</span>
-            <span class="pp-tag">Anglais C1 · Certifié EFSET</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- ─── Photo voyage — Malte, ouverture & curiosité ─── -->
-      <div class="fade-in" style="margin-top:3rem;border-radius:var(--radius-xl);overflow:hidden;position:relative;aspect-ratio:16/7;">
-        <img src="photo-malte.jpg" alt="St Peter's Pool, Malte — séjour linguistique EF Education First de Nathan Livingstone"
-             style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" decoding="async">
-        <div style="position:absolute;bottom:1.2rem;left:1.4rem;background:rgba(255,255,255,.9);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:50px;padding:.35rem 1rem;display:inline-flex;align-items:center;gap:.5rem;box-shadow:0 8px 20px rgba(21,22,44,.12);">
-          <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#FF6452" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-          <span style="font-family:var(--font-body);font-size:.65rem;font-weight:700;letter-spacing:.06em;color:var(--indigo);">St Peter's Pool, Malte · Curiosité & ouverture au monde</span>
-        </div>
-      </div>
-
-    </main>
-  </div>
-
-  <script src="nav.js"></script>
-  <script>
-    createNav('profil');
-    createFooter();
-  </script>
+  </footer>
 </body>
 </html>
